@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-dbt"
+version = "0.1.0"
+category = "etl"
+description = "SigmaOS dbt — SQL-first analytics engineering & transformation"
