@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dbt-maintenance
-description: Maintain SigmaOS-dbt (system): SigmaOS dbt — SQL-first analytics engineering & transformation
+description: "Maintain SigmaOS-dbt (system): SigmaOS dbt — SQL-first analytics engineering & transformation"
 ---
 
 # SigmaOS-dbt Maintenance & Parity Skill
