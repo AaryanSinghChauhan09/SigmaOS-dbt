@@ -1,6 +1,6 @@
 # SigmaOS-dbt
 
-- **Description:** SigmaOS dbt — SQL-first analytics engineering & transformation
+- **Description:** Dbt — SQL-first analytics engineering & transformation
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** inline/unit tests detected

@@ -2,7 +2,7 @@
 name = "SigmaOS-dbt"
 version = "0.1.0"
 category = "Data Tools"
-description = "SigmaOS dbt — SQL-first analytics engineering & transformation"
+description = "Dbt — SQL-first analytics engineering & transformation"
 language = "rust"
 license = "GPL-3.0-or-later"
 

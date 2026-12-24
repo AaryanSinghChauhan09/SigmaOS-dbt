@@ -1,6 +1,6 @@
 # SigmaOS-dbt Component Wiki
 
-SigmaOS dbt — SQL-first analytics engineering & transformation
+Dbt — SQL-first analytics engineering & transformation
 
 ## Overview
 

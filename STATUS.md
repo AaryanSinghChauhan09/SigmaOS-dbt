@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS dbt — SQL-first analytics engineering & transformation
+- **Description:** Dbt — SQL-first analytics engineering & transformation
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-dbt` · Version `0.1.0` · Kind `app_integration` · Category `etl`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

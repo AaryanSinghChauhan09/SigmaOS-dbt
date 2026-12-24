@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-dbt` code, tests, manifests, or docum
 |-------|-------|
 | **Name** | `SigmaOS-dbt` |
 | **Kebab** | `dbt` |
-| **Description** | SigmaOS dbt — SQL-first analytics engineering & transformation |
+| **Description** | Dbt — SQL-first analytics engineering & transformation |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | etl |
