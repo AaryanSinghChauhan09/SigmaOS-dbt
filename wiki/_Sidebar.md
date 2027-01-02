@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [dbt_Wiki](dbt_Wiki.md) — SigmaOS-dbt Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-dbt — Development Plan
 
 ## Fleet
 
